@@ -112,15 +112,15 @@ gh-download REPO_OWNER REPO_NAME FILE_PATH [OPTIONS]
 │                             [required]                                       │
 ╰──────────────────────────────────────────────────────────────────────────────╯
 ╭─ Options ────────────────────────────────────────────────────────────────────╮
-│ --branch  -b      <str>  The branch, tag, or commit SHA to download from.    │
-│                          [default: main]                                     │
-│ --output  -o      <str>  Local path to save the downloaded file or folder.   │
-│                          If downloading a file, this can be a new filename   │
-│                          or a directory. If downloading a folder, this is    │
-│                          the directory where the folder will be placed.      │
-│                          Defaults to the original filename/foldername in the │
-│                          current directory.                                  │
-│ --help    -h             Show this message and exit.                         │
+│ --branch  -b      <str>   The branch, tag, or commit SHA to download from.   │
+│                           [default: main]                                    │
+│ --output  -o      <str>   Local path to save the downloaded file or folder.  │
+│                           If downloading a file, this can be a new filename  │
+│                           or a directory. If downloading a folder, this is   │
+│                           the directory where the folder will be placed.     │
+│                           Defaults to the original filename/foldername in    │
+│                           the current directory.                             │
+│ --help    -h      <bool>  Show this message and exit.                        │
 ╰──────────────────────────────────────────────────────────────────────────────╯
 
 ```
